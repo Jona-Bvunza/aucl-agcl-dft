@@ -1,0 +1,13 @@
+* text=auto
+*.ipynb text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.csv text eol=lf
+*.cif text eol=lf
+*.vasp text eol=lf
+*.png binary
+*.xlsx binary
+*.docx binary
+# Preserve native VASP fixed-width spacing.
+data/runs/** text eol=lf -whitespace

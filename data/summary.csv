@@ -1,0 +1,5 @@
+system,formula_units,static_energy_eV_per_cell,static_energy_eV_per_formula_unit,penalty_kJ_per_mol,band_gap_eV,band_overlap_eV,coordination,mean_metal_Cl_A,volume_A3_per_formula_unit
+AuCl_chain,8,-44.03458826,-5.5043235325,0.000000,1.9542,0.0000,2,2.315539,56.320446
+AuCl_rocksalt,4,-18.47514620,-4.6187865500,85.441330,0.0000,1.1034,6,2.795750,43.704380
+AgCl_chain,8,-42.96487642,-5.3706095525,2.956457,2.5140,0.0000,2,2.369669,55.998985
+AgCl_rocksalt,4,-21.60500426,-5.4012510650,0.000000,0.9188,0.0000,6,2.803088,44.049405
